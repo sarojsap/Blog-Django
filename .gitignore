@@ -1,0 +1,28 @@
+# Python
+*.pyc
+__pycache__/
+*~
+*.log
+*.pot
+*.mo
+*.pmo
+*.pyi
+.coverage
+.tox
+.mypy_cache
+.pytest_cache
+.venv/
+env/
+venv/
+ENV/
+
+# Django-specific
+db.sqlite3
+media/
+static_collected/
+local_settings.py
+.env
+
+# IDE-specific
+.idea/  # PyCharm
+.vscode/ # VS Code (consider adding only specific settings to version control if needed)
