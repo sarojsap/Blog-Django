@@ -1,0 +1,13 @@
+{% extends "blog/base.html" %}
+
+{% block title %}{{ post.title }}{% endblock title %}
+
+{% block content %}
+    <div>
+        <h1 class="font-bold text-blue-600 hover:text-red-800 transition-colors">{{post.title}}</h1>
+        <p class="italic text-sm text-gray-500 mt-1">
+            Published {{post.publish}} by {{post.author}}
+        </p>
+        <div class="mt-3 text-gray-700 leading-relaxed">{{post.body |linebreaks}}</div>
+    </div>
+{% endblock content %}
